@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="family_self">#24C1E0</color>
+    <color name="family_parent">#4285F4</color>
+    <color name="family_grandparent">#0F9D58</color>
+    <color name="family_uncle_aunt">#F4B400</color>
+    <color name="family_sibling">#4285F4</color>
+    <color name="family_cousin">#DB4437</color>
+</resources>
